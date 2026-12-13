@@ -165,6 +165,16 @@ h1,h2,h3{overflow-wrap:break-word;hyphens:auto}
 @media(min-width:3000px){.links.founder{max-width:1000px}}
 footer .wrap{text-align:center}.legal{max-width:62em;margin:10px auto 0;font-size:13px;line-height:1.55;opacity:.85}@media(min-width:2000px){.legal{font-size:17px}}
 .legal.reg{opacity:1;font-weight:500}
+.tandem{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:24px;align-items:stretch}
+.panel{border:1.5px solid #3b5a96;border-radius:6px;padding:26px;background:rgba(255,255,255,.03);display:flex;flex-direction:column}
+.panel h3{font-size:20px;margin-bottom:12px;color:#fff}.panel ul{padding-left:20px;color:#d3daee;margin-bottom:18px}.panel li{margin-bottom:4px}
+.plus{align-self:center;width:44px;height:44px;border-radius:50%;background:var(--cyan);color:var(--navy);font:700 26px/44px var(--head);text-align:center}
+.plogo{display:flex;gap:16px;align-items:center;margin-bottom:16px}.plogo h3{margin:0}.plogo .tag{margin-bottom:4px}
+.plogo .ph,.emblem{width:76px;height:76px;aspect-ratio:1;flex:none;padding:0;align-items:center;font-size:11px}.emblem img{width:100%;height:100%;border-radius:50%;display:block}
+.pinfo{margin-top:auto;border-top:1px solid #3b5a96;padding-top:12px;font-size:14px;line-height:1.6;color:#b4c0df}.pinfo p{margin-bottom:2px}.pinfo a{color:var(--cyan)}
+@media(max-width:820px){.tandem{grid-template-columns:minmax(0,560px);justify-content:center}.plus{justify-self:center}}
+@media(max-width:1000px){nav ul{gap:16px}nav ul a{font-size:14px}}
+@media(min-width:2000px){.pinfo{font-size:18px}.panel h3{font-size:26px}.plus{width:60px;height:60px;line-height:60px}.plogo .ph{width:100px}}
 </style>
 </head>
 <body>
@@ -176,6 +186,7 @@ footer .wrap{text-align:center}.legal{max-width:62em;margin:10px auto 0;font-siz
         <ul>
           <li><a href="#robotics" data-ru="Робототехника" data-zh="机器人">Robotics</a></li>
           <li><a href="#cycle" data-ru="Полный цикл" data-zh="全流程">Full cycle</a></li>
+          <li><a href="#partner" data-ru="Партнёр" data-zh="合作伙伴">Partner</a></li>
           <li><a href="#apps" data-ru="Приложения" data-zh="应用">Apps</a></li>
           <li><a href="#services" data-ru="Другие услуги" data-zh="其他服务">Other services</a></li>
           <li><a href="#contact" data-ru="Контакты" data-zh="联系我们">Contact</a></li>
@@ -190,26 +201,29 @@ footer .wrap{text-align:center}.legal{max-width:62em;margin:10px auto 0;font-siz
         <a class="btn btn-main" href="#contact" data-ru="Обсудить проект" data-zh="洽谈项目">Discuss your project</a>
         <a class="btn btn-ghost" href="#robotics" data-ru="Что мы делаем" data-zh="我们的业务">What we do</a>
       </div>
-      <svg class="arm" viewBox="0 0 400 400" role="img" aria-label="Robotic arm">
+      <svg class="arm" viewBox="40 40 400 340" role="img" aria-label="Robotic arm">
         <g fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="M70 360h260" stroke="#4f78c0"/>
           <path d="M120 360v-30h160v30z"/>
           <rect x="170" y="290" width="60" height="40"/>
-          <g class="seg s1">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-8 200 290;10 200 290;-8 200 290" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="6s" repeatCount="indefinite"/>
             <rect x="180" y="150" width="40" height="145" rx="6"/>
-            <circle cx="200" cy="290" r="10" stroke="#35c0ff"/>
-            <g class="seg s2">
-              <rect x="190" y="130" width="130" height="36" rx="6" transform="rotate(-20 200 150)"/>
-              <circle cx="200" cy="150" r="12" stroke="#35c0ff"/>
+            <circle cx="200" cy="150" r="12" stroke="#35c0ff"/>
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="14 200 150;-12 200 150;14 200 150" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="6s" repeatCount="indefinite"/>
               <g transform="rotate(-20 200 150)">
-                <g style="transform-origin:315px 148px;transform-box:view-box;animation:sway3 6s ease-in-out infinite" class="s3">
+                <rect x="190" y="130" width="130" height="36" rx="6"/>
+                <circle cx="314" cy="148" r="9" stroke="#35c0ff"/>
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" values="-10 314 148;16 314 148;-10 314 148" keyTimes="0;.5;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1" dur="6s" repeatCount="indefinite"/>
                   <rect x="312" y="136" width="70" height="24" rx="5"/>
-                  <circle cx="314" cy="148" r="9" stroke="#35c0ff"/>
                   <path d="M382 138l18 -8M382 158l18 8"/>
                 </g>
               </g>
             </g>
           </g>
+          <circle cx="200" cy="290" r="10" stroke="#35c0ff"/>
         </g>
       </svg>
     </div>
@@ -264,6 +278,34 @@ footer .wrap{text-align:center}.legal{max-width:62em;margin:10px auto 0;font-siz
   </div>
 </section>
 
+<section class="robots partner" id="partner">
+  <div class="wrap">
+    <h2 data-ru="Мы работаем в связке с партнёром" data-zh="与合作伙伴紧密协作">We work in tandem with our partner</h2>
+    <p class="intro" data-ru="Аппаратную часть и программы мы создаём вместе, поэтому электроника, корпус и код согласованы между собой." data-zh="硬件与软件由我们共同完成，电子电路、外壳与代码彼此协调一致。">We build hardware and software together, so the electronics, the enclosure and the code fit each other.</p>
+    <div class="tandem">
+      <div class="panel">
+        <div class="plogo"><span class="emblem" id="emb"></span><div><span class="tag" data-ru="Мы" data-zh="我们">Us</span><h3>Horizon IT Solutions</h3></div></div>
+        <ul data-ru="<li>Программы для роботов и логика управления</li><li>Приложения и облачные сервисы</li><li>Концепция продукта, продажи и поддержка клиентов</li>" data-zh="<li>机器人软件与控制逻辑</li><li>应用与云服务</li><li>产品理念、销售与客户支持</li>"><li>Robot software and control logic</li><li>Apps and cloud services</li><li>Product concept, sales and customer support</li></ul>
+        <div class="pinfo">
+          <p data-ru="Юрлицо (заглушка): ООО «Заглушка» · рег. № 000-000-000" data-zh="法人（占位）：占位有限公司 · 注册号 000-000-000">Legal entity (placeholder): Placeholder Ltd · Reg. No. 000-000-000</p>
+          <p data-ru="Адрес (заглушка): планета Марс, гора Олимп, ул. Антарктическая, 42" data-zh="地址（占位）：火星奥林帕斯山，南极街 42 号">Address (placeholder): 42 Antarctic Street, Olympus Mons, Planet Mars</p>
+          <p data-ru="Контакты:" data-zh="联系方式：">Contacts:</p><p><a href="mailto:HorizontITSolutions@proton.me">HorizontITSolutions@proton.me</a></p>
+        </div>
+      </div>
+      <div class="plus" aria-hidden="true">+</div>
+      <div class="panel">
+        <div class="plogo"><div class="ph" aria-hidden="true"><span data-ru="Логотип" data-zh="标志">Logo</span></div><div><span class="tag" data-ru="Наш партнёр" data-zh="我们的合作伙伴">Our partner</span><h3 data-ru="Название партнёрской компании" data-zh="合作伙伴公司名称">Partner company name</h3></div></div>
+        <ul data-ru="<li>Основной разработчик плат и корпусов роботов</li><li>Соразработчик программного обеспечения</li><li>Прототипирование, производство и сборка</li>" data-zh="<li>机器人电路板与外壳的主要研发方</li><li>软件联合研发方</li><li>原型制作、生产与组装</li>"><li>Main developer of robot boards and enclosures</li><li>Co-developer of the software</li><li>Prototyping, manufacturing and assembly</li></ul>
+        <div class="pinfo">
+          <p data-ru="Юрлицо (заглушка): ООО «Партнёр-Заглушка» · рег. № 000-000-000" data-zh="法人（占位）：占位合作伙伴有限公司 · 注册号 000-000-000">Legal entity (placeholder): Partner Placeholder Ltd · Reg. No. 000-000-000</p>
+          <p data-ru="Адрес (заглушка): Луна, Море Спокойствия, ул. Юпитерская, 7" data-zh="地址（占位）：月球宁静海，木星街 7 号">Address (placeholder): 7 Jupiter Street, Mare Tranquillitatis, the Moon</p>
+          <p data-ru="Контакты (заглушка):" data-zh="联系方式（占位）：">Contacts (placeholder):</p><p><a href="placeholder.html?to=Partner+website" target="_blank" rel="noopener">partner@example.com</a> · <a href="placeholder.html?to=Partner+website" target="_blank" rel="noopener">partner-site.example</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="apps" id="apps">
   <div class="wrap">
     <h2 data-ru="Приложения: собственные продукты и разработка на заказ" data-zh="应用：自有产品与定制开发">Apps: our own products and custom development</h2>
@@ -312,6 +354,8 @@ footer .wrap{text-align:center}.legal{max-width:62em;margin:10px auto 0;font-siz
 <footer><div class="wrap">© <span id="y">2026</span> Horizon IT Solutions · <span data-ru="Стартап на ранней стадии" data-zh="初创公司">Early-stage startup</span><p class="legal reg" data-ru="Реквизиты (заглушка): ООО «Заглушка» · рег. № 000-000-000 · адрес: планета Марс, гора Олимп, ул. Антарктическая, 42" data-zh="公司信息（占位）：占位有限公司 · 注册号 000-000-000 · 地址：火星奥林帕斯山，南极街 42 号">Company details (placeholder): Placeholder Ltd · Reg. No. 000-000-000 · Address: 42 Antarctic Street, Olympus Mons, Planet Mars</p><p class="legal" data-ru="Информация на сайте носит ознакомительный характер и не является публичной офертой или обязывающим предложением заключить договор. Описания, наличие, цены и условия согласуются индивидуально или устанавливаются продавцом товара. Роботы разрабатываются и производятся совместно с нашей компанией-партнёром, а продаёт их Horizon IT Solutions; условия продажи указываются на соответствующей площадке." data-zh="本网站信息仅供参考，不构成公开要约或具有约束力的订约提议。产品描述、库存、价格及条款由双方单独协商，或由商品卖家确定。机器人与我们的合作伙伴公司共同研发和生产，由 Horizon IT Solutions 销售；销售条款以相应平台上的说明为准。">The information on this site is for general information only and is not a public offer or a binding proposal to enter into a contract. Descriptions, availability, prices and terms are agreed individually or set by the seller of the product. Robots are developed and manufactured together with our partner company and sold by Horizon IT Solutions; the terms of sale are stated on the relevant marketplace.</p></div></footer>
 
 <script>
+var em=document.getElementById('emb'),lg=document.querySelector('.logo img');if(em&&lg){var c=lg.cloneNode();c.alt='';em.appendChild(c)}
+var arm=document.querySelector('.arm');if(arm&&arm.pauseAnimations&&matchMedia('(prefers-reduced-motion: reduce)').matches)arm.pauseAnimations();
 document.getElementById('y').textContent=new Date().getFullYear();
 var els=document.querySelectorAll('[data-ru]'),btns=document.querySelectorAll('.lang');
 var T={en:'Horizon IT Solutions – robotics hardware and software',ru:'Horizon IT Solutions – разработка и продажа роботов, ПО для роботов',zh:'Horizon IT Solutions – 机器人硬件与软件'};
