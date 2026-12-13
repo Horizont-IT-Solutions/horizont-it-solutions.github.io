@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Placeholder page – Horizon IT Solutions</title>
+<style>
+:root{--navy:#0b1730;--cyan:#35c0ff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;color:#fff;background:var(--navy);
+background-image:linear-gradient(rgba(79,120,192,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(79,120,192,.16) 1px,transparent 1px);background-size:40px 40px;
+font:17px/1.6 system-ui,'PingFang SC','Microsoft YaHei',sans-serif}
+main{max-width:30em}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.15;margin:0 0 14px}
+p{color:#c9d6f2;margin:0 0 12px}
+.dest{display:inline-block;margin:10px 0 24px;padding:6px 16px;border:1.5px solid #4f78c0;border-radius:4px;color:var(--cyan);font-weight:600}
+a.back{display:inline-block;background:var(--cyan);color:var(--navy);padding:13px 24px;border-radius:4px;font-weight:600;text-decoration:none}
+a.back:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="h">This is a placeholder page</h1>
+  <p id="t">The button you clicked works. Once the real link is ready, it will lead to:</p>
+  <div class="dest" id="d">example destination</div><br>
+  <a class="back" id="b" href="index.html">Back to the site</a>
+</main>
+<script>
+var L={
+ en:['This is a placeholder page','The button you clicked works. Once the real link is ready, it will lead to:','Back to the site','Horizon IT Solutions – placeholder'],
+ ru:['Это страница-заглушка','Нажатая кнопка работает. Когда появится настоящая ссылка, она будет вести сюда:','Вернуться на сайт','Horizon IT Solutions – заглушка'],
+ zh:['这是一个占位页面','您点击的按钮工作正常。真实链接准备好后，将跳转至：','返回网站','Horizon IT Solutions – 占位页']};
+var l='en';try{l=localStorage.getItem('lang')||'en'}catch(e){}if(!L[l])l='en';
+document.documentElement.lang=l==='zh'?'zh-Hans':l;
+document.getElementById('h').textContent=L[l][0];document.getElementById('t').textContent=L[l][1];
+document.getElementById('b').textContent=L[l][2];document.title=L[l][3];
+var to=new URLSearchParams(location.search).get('to');if(to)document.getElementById('d').textContent=to;
+</script>
+</body>
+</html>
